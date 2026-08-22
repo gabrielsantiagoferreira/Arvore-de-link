@@ -1,0 +1,41 @@
+*{
+    text-align: center;
+}
+
+.Botoes{
+    border-radius: 10px;
+    border-color: black;
+    padding: 20px;
+    margin: 40px;
+    transition: 0.3s;
+}
+
+#instagram{
+    background-color: rgb(255, 77, 216);
+    color: white;
+}
+
+#instagram:hover {
+    background-color: rgb(221, 63, 186);
+    padding: 25px;
+}
+
+#youtube{
+    background-color: red;
+    color: white;
+}
+
+#youtube:hover {
+    background-color: rgb(186, 2, 2);
+    transform: translateY(-5px);
+}
+
+#tiktok{
+    background-color: rgb(53, 53, 53);
+    color: white;
+}
+
+#tiktok:hover {
+    background-color: rgb(22, 22, 22);
+    transform: translateY(+5px);
+}
